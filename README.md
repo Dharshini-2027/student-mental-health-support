@@ -1,4 +1,4 @@
-# Mental Care Path (VADS CalmCoders)
+# Mental Care Path 
 
 Requires Node.js (LTS). Open this folder in VS Code, then use two terminals:
 
