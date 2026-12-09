@@ -59,4 +59,5 @@ app.post("/api/appointment", (req, res) => {
   res.json({ status: "booked" });
 });
 
-app.listen(5000, () => console.log("Server running on http://localhost:5000"));
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => console.log("Server running on port " + PORT));

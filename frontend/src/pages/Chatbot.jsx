@@ -7,7 +7,7 @@ const Chatbot = () => {
   const sendMessage = async (text) => {
     setMessages((prev) => [...prev, { type: "user", text }]);
 
-    const res = await fetch("http://localhost:5000/api/chat", {
+    const res = await fetch((process.env.REACT_APP_API_URL || "http://localhost:5000") + "/api/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ message: text }),

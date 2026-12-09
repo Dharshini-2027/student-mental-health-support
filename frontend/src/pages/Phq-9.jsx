@@ -38,7 +38,7 @@ export default function PhqTest() {
     setScore(total);
 
     // Save to backend
-    await fetch("http://localhost:5000/api/phq-result", {
+    await fetch((process.env.REACT_APP_API_URL || "http://localhost:5000") + "/api/phq-result", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
